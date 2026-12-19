@@ -1,0 +1,8 @@
+# Case pack belongs to CrackNontech - never publish
+*case_quest_by_cracknontech*.pdf
+outputs/case.txt
+# generated / scratch
+outputs/render/
+__pycache__/
+*.pyc
+~$*
